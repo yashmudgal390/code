@@ -1,3 +1,4 @@
+package Array;
 public class trapedrainwater {
     public static int trapwater(int height[]){
         int n = height.length;
@@ -12,7 +13,7 @@ public class trapedrainwater {
 
         int rightmax[]=new int [n];
         rightmax[n-1]=height[n-1];
-        for(int i = n-2; i>=0 ; i--){z
+        for(int i = n-2; i>=0 ; i--){
             rightmax[i]=Math.max(height[i],rightmax[i+1]);
         }
 

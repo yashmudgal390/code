@@ -1,4 +1,4 @@
-
+package String;
 public class substring {
     public static String Substr(String str ,int si , int ei){
         String subStr ="";

@@ -1,3 +1,4 @@
+package String;
 public class Palindromestr {
     public static boolean ispalindrome(String str){
         for(int i =0 ; i < str.length();i++){

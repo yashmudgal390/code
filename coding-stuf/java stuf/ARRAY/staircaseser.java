@@ -1,3 +1,4 @@
+package Array;
 public class staircaseser {
     public static boolean stser(int matrix[][],int key){
         int row = 0;

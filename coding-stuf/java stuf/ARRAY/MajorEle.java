@@ -1,3 +1,4 @@
+package Array;
 public class MajorEle {
     // Returns the majority element (> n/2 occurrences) or -1 if none.
     // public static int majorEle(int nums[]) {

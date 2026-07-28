@@ -1,3 +1,4 @@
+package Array;
 public class removeDuplicate {
     public static int removeDupli(int arr[]){
         int n = arr.length;

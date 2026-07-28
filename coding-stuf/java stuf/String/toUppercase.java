@@ -1,3 +1,4 @@
+package String;
 public class toUppercase {
 
     public static String toupca(String str){

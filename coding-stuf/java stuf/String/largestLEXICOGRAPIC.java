@@ -1,3 +1,5 @@
+package String;
+
 public class largestLEXICOGRAPIC {
     public static void main (String args[]){
         String fruits[] = {"apple","mango","banana"};

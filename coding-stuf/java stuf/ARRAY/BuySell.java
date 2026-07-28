@@ -1,3 +1,4 @@
+package Array;
 public class BuySell {
     public static int buyme(int price[]){
         int bp=Integer.MAX_VALUE;

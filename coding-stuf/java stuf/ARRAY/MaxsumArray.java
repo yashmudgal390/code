@@ -1,3 +1,4 @@
+package Array;
 //   //brute force.
 // public class MaxsumArray {
 //     public static void maxSSarray(int num[]){

@@ -1,4 +1,4 @@
-
+package String;
 public class GetshortPath {
     public static float Shortpath(String path){
         int x =0;

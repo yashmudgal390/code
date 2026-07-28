@@ -1,3 +1,4 @@
+package String;
 // public class Compressstr {
 
 //     public static String comp(String str){

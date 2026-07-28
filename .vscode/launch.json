@@ -6,6 +6,83 @@
     "configurations": [
         {
             "type": "java",
+            "name": "infiniteArray",
+            "request": "launch",
+            "mainClass": "Array.infiniteArray",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
+            "name": "binarysearch_Flor",
+            "request": "launch",
+            "mainClass": "binarysearch.binarysearch_Flor",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
+            "name": "Flor",
+            "request": "launch",
+            "mainClass": "binarysearch.Flor",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
+            "name": "ceiling",
+            "request": "launch",
+            "mainClass": "binarysearch.ceiling",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
+            "name": "toUppercase",
+            "request": "launch",
+            "mainClass": "String.toUppercase",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
+            "name": "OOPS",
+            "request": "launch",
+            "mainClass": "OOPS.OOPS",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
+            "name": "practice",
+            "request": "launch",
+            "mainClass": "practice",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
+            "name": "patterns",
+            "request": "launch",
+            "mainClass": "patterns",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
+            "name": "binarySearch",
+            "request": "launch",
+            "mainClass": "ARRAY.binarySearch",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
+            "name": "arrays",
+            "request": "launch",
+            "mainClass": "ARRAY.arrays",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
+            "name": "Ceiling",
+            "request": "launch",
+            "mainClass": "Ceiling",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
             "name": "Rotate",
             "request": "launch",
             "mainClass": "Rotate",

@@ -1,3 +1,4 @@
+package Array;
 public class SubArrays {
     public static void Subarr(int numbers[]){
         for( int i = 0 ; i< numbers.length;i++){

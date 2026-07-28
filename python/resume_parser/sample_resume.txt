@@ -1,0 +1,6 @@
+Rahul Sharma
+Email: rahul.sharma@email.com
+Phone: +91-9876543210
+Skills: Python, React, SQL, Machine Learning
+Experience: 2 years as Software Engineer at TCS
+Education: B.Tech Computer Science, Delhi University

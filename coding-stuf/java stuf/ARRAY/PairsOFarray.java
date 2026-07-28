@@ -1,3 +1,4 @@
+package Array;
 public class PairsOFarray {
     public static void pairArr(int numbers[]){
         int tp =0;

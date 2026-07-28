@@ -1,0 +1,13 @@
+{
+  "name": "Rahul Sharma",
+  "email": "rahul.sharma@email.com",
+  "phone": "+91-9876543210",
+  "skills": [
+    "Python",
+    "React",
+    "SQL",
+    "Machine Learning"
+  ],
+  "experience_years": 2,
+  "education": "B.Tech Computer Science, Delhi University"
+}

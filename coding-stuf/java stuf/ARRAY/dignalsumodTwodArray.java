@@ -1,3 +1,4 @@
+package Array;
 public class dignalsumodTwodArray {
     public static int diagnolsun(int matrix[][]){
     int sum = 0; 

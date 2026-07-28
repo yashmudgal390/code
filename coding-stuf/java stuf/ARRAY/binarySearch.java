@@ -1,3 +1,4 @@
+package Array;
 // public class binarySearch {
 //     public static int binSer(int numbers[],int key){
 //         int start =0, end = numbers.length -1;

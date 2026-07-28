@@ -1,3 +1,5 @@
+package bits;
+
 public class bitOperations {
     public static void EvenorOdd(int n ){
         int bitmask = 1;
