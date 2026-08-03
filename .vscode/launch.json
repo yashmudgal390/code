@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "RotationCount",
+            "request": "launch",
+            "mainClass": "binarysearch.RotationCount",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
             "name": "RBS",
             "request": "launch",
             "mainClass": "binarysearch.RBS",
