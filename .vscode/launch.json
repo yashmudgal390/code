@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "RBS",
+            "request": "launch",
+            "mainClass": "binarysearch.RBS",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
             "name": "infiniteArray",
             "request": "launch",
             "mainClass": "Array.infiniteArray",
