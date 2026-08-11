@@ -6,6 +6,14 @@ public class RBS{
         int []dupArr = {2,2,2,2,7,2,2,2};
         System.out.println(findPivot(arr));
         System.out.println(findPivotWithDuplicates(dupArr));
+        int pivot = findPivot(arr);
+        if(pivot == -1){
+            System.out.println(binarySearch(arr,0,0,arr.length-1));
+        }
+        else{
+            System.out.println(binarySearch(arr,0,0,pivot));
+            System.out.println(binarySearch(arr,0,pivot+1,arr.length-1));
+        }
     }
     static int binarySearch(int []arr, int target , int start , int end){
         while(start <= end){

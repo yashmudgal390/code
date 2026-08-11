@@ -97,6 +97,26 @@ public class Sort {
 
 
 
+    public static void cycleSort(int []arr){
+        int i =0;
+        while(i< arr.length){
+            int correct = arr[i]-1;
+            if(arr[i] != arr[correct]){
+                swap(arr, i, correct);
+            }else{
+                i++;
+            }
+        }
+    }
+    static void swap(int[] arr, int first, int second){
+        int t = arr[first];
+        arr[first] = arr[second];
+        arr[second] = t;
+    }
+
+
+
+
     public static void main(String[] args) {
         int num[] = {5, 4, 1, 3, 2};
         // inbuilt
@@ -104,7 +124,8 @@ public class Sort {
         // // bubbleSort(num);
         // // selSort(num);
         // // inseSort(num);
-        countSort(num);
+        // // countSort(num);
+        cycleSort(num);
         // Print sorted array
         System.out.println("Sorted Array:");
         for (int i = 0;i<num.length;i++) {
@@ -112,4 +133,6 @@ public class Sort {
         }
         
     }
+
+
 }

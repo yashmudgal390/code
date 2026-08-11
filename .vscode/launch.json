@@ -6,6 +6,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Sort",
+            "request": "launch",
+            "mainClass": "Array.Sort",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
+            "name": "rbss",
+            "request": "launch",
+            "mainClass": "binarysearch.rbss",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
+            "name": "TwoD",
+            "request": "launch",
+            "mainClass": "binarysearch.TwoD",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
             "name": "RotationCount",
             "request": "launch",
             "mainClass": "binarysearch.RotationCount",
