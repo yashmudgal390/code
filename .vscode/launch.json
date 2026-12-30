@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "UnionOfSortedArray",
+            "request": "launch",
+            "mainClass": "Array.UnionOfSortedArray",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
+            "name": "fibo",
+            "request": "launch",
+            "mainClass": "Recursion.fibo",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
             "name": "Sort",
             "request": "launch",
             "mainClass": "Array.Sort",
