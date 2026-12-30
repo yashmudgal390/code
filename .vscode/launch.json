@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "IntersectionArray",
+            "request": "launch",
+            "mainClass": "Array.IntersectionArray",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
             "name": "UnionOfSortedArray",
             "request": "launch",
             "mainClass": "Array.UnionOfSortedArray",
