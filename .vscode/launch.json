@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "findNumbersSTRIVER",
+            "request": "launch",
+            "mainClass": "Array.findNumbersSTRIVER",
+            "projectName": "coding-stuf_e5f71d1c"
+        },
+        {
+            "type": "java",
             "name": "IntersectionArray",
             "request": "launch",
             "mainClass": "Array.IntersectionArray",
